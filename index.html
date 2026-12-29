@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>拾色笺 · InkHue — Daily Chinese Traditional Color Puzzle</title>
+  <meta name="description" content="A free 60-second daily puzzle. Read a public-domain poem clue, guess today's Chinese traditional color, and save a xuan-paper result card. No sign-up.">
+  <link rel="canonical" href="https://isaneslctxuy.github.io/inkhue/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="InkHue">
+  <meta property="og:title" content="拾色笺 · InkHue — Daily Chinese Traditional Color Puzzle">
+  <meta property="og:description" content="One traditional color a day. Poem clue, pigment story, then a xuan-paper card you can share. Free, no sign-up.">
+  <meta property="og:url" content="https://isaneslctxuy.github.io/inkhue/">
+  <meta property="og:image" content="https://isaneslctxuy.github.io/inkhue/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="拾色笺 · InkHue — Daily Chinese Traditional Color Puzzle">
+  <meta name="twitter:description" content="Guess today's Chinese traditional color from a poem clue. Free daily puzzle, no sign-up.">
+  <meta name="twitter:image" content="https://isaneslctxuy.github.io/inkhue/og.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "InkHue",
+    "alternateName": "拾色笺",
+    "url": "https://isaneslctxuy.github.io/inkhue/",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "A free daily bilingual puzzle about Chinese traditional colors."
+  }
+  </script>
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f3eee4">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="paper" aria-hidden="true"></div>
+  <header class="top">
+    <div class="brand">
+      <span class="seal" aria-hidden="true">色</span>
+      <div>
+        <p class="brand-cn">拾色笺 · InkHue</p>
+        <p class="brand-en">每日寻色 · Daily Traditional Color</p>
+      </div>
+    </div>
+    <button type="button" class="lang" id="langBtn" aria-label="Switch language">EN</button>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="kicker" id="puzzleMeta">第 — 题</p>
+      <h1 id="headline">今日一色，四次可寻</h1>
+      <p class="lede" id="lede">免登录。线索从诗句到颜料再到色差，答完生成一张宣纸色笺。</p>
+    </section>
+
+    <section class="clues" id="clues" aria-live="polite"></section>
+
+    <section class="choices" id="choices" aria-label="Color choices"></section>
+
+    <p class="status" id="status" role="status"></p>
+
+    <section class="result hidden" id="result">
+      <div class="reveal">
+        <div class="swatch" id="swatch"></div>
+        <div>
+          <p class="reveal-name" id="revealName"></p>
+          <p class="reveal-meta" id="revealMeta"></p>
+          <p class="reveal-poem" id="revealPoem"></p>
+        </div>
+      </div>
+      <canvas id="card" width="1080" height="1440" aria-label="Daily ink card"></canvas>
+      <div class="actions">
+        <button type="button" id="saveBtn">保存色笺</button>
+        <button type="button" id="shareBtn">分享战绩</button>
+      </div>
+    </section>
+
+    <div class="kit-note" id="kitNote">
+      <a id="kitLink" href="https://www.creem.io/product/prod_5L1FYjsvKHuvQrSNYfSHps" target="_blank" rel="noopener">东方水墨·宣纸素材包 InkHue Studio Kit · $14</a>
+    </div>
+
+    <section class="stats" id="stats" aria-label="Local stats"></section>
+  </main>
+
+  <footer>
+    <p id="footNote">题目按北京时间每日 00:00 更换。战绩只存在你的浏览器里。</p>
+    <p>Support: <a href="mailto:support@crismon.studio">support@crismon.studio</a> · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms</a></p>
+    <p class="disc" id="disc">古典诗句为公有领域原文。英文线索为原创意译。色彩仅供欣赏与设计参考。</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1190 @@
+[
+  {
+    "id": 1,
+    "slug": "tianqing",
+    "name_cn": "天青",
+    "pinyin": "tiān qīng",
+    "name_en": "Sky Celadon",
+    "hex": "#6EAEB0",
+    "rgb": [
+      110,
+      174,
+      176
+    ],
+    "hsl": [
+      182,
+      29,
+      56
+    ],
+    "family": "celadon",
+    "poem_cn": "水绿天青不起尘，风光和暖胜三秦。",
+    "poet_cn": "李白",
+    "poet_en": "Li Bai",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "After rain the sky breaks open, and the river keeps a quiet blue-green that no dust can trouble.",
+    "clue_2_pigment_cn": "雨过天青的汝窑釉色，青中带蓝，如澄澈初晴的天空。",
+    "clue_2_pigment_en": "The blue-green glaze of Ru ware after rain: sky cleared, with a cool celadon cast.",
+    "clue_3_hint_cn": "比月白更深，比石绿更偏蓝，是雨后初晴的天色。",
+    "clue_3_hint_en": "Deeper than moon white, bluer than mineral green: the sky just after rain.",
+    "distractors": [
+      "piaose",
+      "ouhe",
+      "cangse"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "yuebai",
+    "name_cn": "月白",
+    "pinyin": "yuè bái",
+    "name_en": "Moon White",
+    "hex": "#D6E8F0",
+    "rgb": [
+      214,
+      232,
+      240
+    ],
+    "hsl": [
+      198,
+      46,
+      89
+    ],
+    "family": "white",
+    "poem_cn": "天清江月白，心静海鸥知。",
+    "poet_cn": "李白",
+    "poet_en": "Li Bai",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "The river is clear and the moon is white; only a still heart notices the gull.",
+    "clue_2_pigment_cn": "月色微蓝之白，如月下薄霜覆在素绢上。",
+    "clue_2_pigment_en": "A white faintly washed with blue, like thin frost on plain silk under the moon.",
+    "clue_3_hint_cn": "近白而含一点淡蓝，比霜色更柔、更润。",
+    "clue_3_hint_en": "Nearly white, with a trace of pale blue; softer and moister than frost.",
+    "distractors": [
+      "shuangse",
+      "suse",
+      "tubai"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "shilv",
+    "name_cn": "石绿",
+    "pinyin": "shí lǜ",
+    "name_en": "Mineral Green",
+    "hex": "#2F7A68",
+    "rgb": [
+      47,
+      122,
+      104
+    ],
+    "hsl": [
+      166,
+      44,
+      33
+    ],
+    "family": "green",
+    "poem_cn": "螺青点出暮山色，石绿染成春浦潮。",
+    "poet_cn": "陆游",
+    "poet_en": "Lu You",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Snail-blue dots the dusk hills; mineral green dyes the spring tide along the shore.",
+    "clue_2_pigment_cn": "孔雀石研磨的矿物颜料，沉稳的铜绿，用于山水画点染。",
+    "clue_2_pigment_en": "Ground malachite: a steady copper-green used to stain mountains and water in landscape painting.",
+    "clue_3_hint_cn": "比竹青更深、更矿物，带一点蓝的铜绿。",
+    "clue_3_hint_en": "Deeper and more mineral than bamboo green, a copper-green leaning slightly blue.",
+    "distractors": [
+      "cangse",
+      "zhuqing",
+      "liulv"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "dailan",
+    "name_cn": "黛蓝",
+    "pinyin": "dài lán",
+    "name_en": "Eyebrow Indigo",
+    "hex": "#3A4C66",
+    "rgb": [
+      58,
+      76,
+      102
+    ],
+    "hsl": [
+      215,
+      28,
+      31
+    ],
+    "family": "blue",
+    "poem_cn": "窗中远岫青如黛，门外长江绿似苔。",
+    "poet_cn": "韦庄",
+    "poet_en": "Wei Zhuang",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "Through the window, distant ridges are blue as painted brows; beyond the gate, the long river is green as moss.",
+    "clue_2_pigment_cn": "黛为青黑色画眉颜料，黛蓝是眉黛般的灰蓝。",
+    "clue_2_pigment_en": "Dai was the blue-black pigment of painted brows; dai-blue is that brow-dark, greyed indigo.",
+    "clue_3_hint_cn": "灰蓝偏深，像远山入夜前的眉黛。",
+    "clue_3_hint_en": "A deep grey-blue, like distant hills darkening into painted brows before night.",
+    "distractors": [
+      "canglan",
+      "yaqing",
+      "ganqing"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "yanzhi",
+    "name_cn": "胭脂",
+    "pinyin": "yān zhi",
+    "name_en": "Rouge",
+    "hex": "#B23A48",
+    "rgb": [
+      178,
+      58,
+      72
+    ],
+    "hsl": [
+      353,
+      51,
+      46
+    ],
+    "family": "red",
+    "poem_cn": "紫房日照胭脂拆，素艳风吹腻粉开。",
+    "poet_cn": "白居易",
+    "poet_en": "Bai Juyi",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "Sunlight splits the purple buds into rouge; the wind opens plain petals dusted with powder.",
+    "clue_2_pigment_cn": "红蓝花或苏木提取的红色妆彩，用于点唇敷颊。",
+    "clue_2_pigment_en": "A red cosmetic drawn from safflower or sappanwood, used for lips and cheeks.",
+    "clue_3_hint_cn": "沉静的妆红，比妃色深，比银红更浓。",
+    "clue_3_hint_en": "A quiet cosmetic red, deeper than consort pink and richer than silver red.",
+    "distractors": [
+      "feise",
+      "yinhong",
+      "zheshi"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "zheshi",
+    "name_cn": "赭石",
+    "pinyin": "zhě shí",
+    "name_en": "Ochre",
+    "hex": "#9A5B3C",
+    "rgb": [
+      154,
+      91,
+      60
+    ],
+    "hsl": [
+      20,
+      44,
+      42
+    ],
+    "family": "earth",
+    "poem_cn": "卫仗留春碧，宫衣想赭黄。",
+    "poet_cn": "郭祥正",
+    "poet_en": "Guo Xiangzheng",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "The guards' staves keep the green of spring; the palace robes recall an ochre yellow.",
+    "clue_2_pigment_cn": "赤铁矿类土质颜料，暖褐中带红，山水画中染坡石。",
+    "clue_2_pigment_en": "An earth pigment from iron-rich stone, warm brown with red, used to stain slopes and rocks.",
+    "clue_3_hint_cn": "暖褐偏红的土色，比檀色更深、更沉。",
+    "clue_3_hint_en": "A warm reddish earth brown, deeper and heavier than sandalwood.",
+    "distractors": [
+      "tanse",
+      "hupo",
+      "lise"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "zhuqing",
+    "name_cn": "竹青",
+    "pinyin": "zhú qīng",
+    "name_en": "Bamboo Green",
+    "hex": "#6E9A6A",
+    "rgb": [
+      110,
+      154,
+      106
+    ],
+    "hsl": [
+      115,
+      19,
+      51
+    ],
+    "family": "green",
+    "poem_cn": "古墙犹竹色，虚阁自松声。",
+    "poet_cn": "杜甫",
+    "poet_en": "Du Fu",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "The old wall still holds the colour of bamboo; the empty pavilion keeps the sound of pines.",
+    "clue_2_pigment_cn": "新竹外皮的青绿，清润而不艳。",
+    "clue_2_pigment_en": "The fresh green of young bamboo skin: clear, moist, and never loud.",
+    "clue_3_hint_cn": "清润的竹叶青绿，比柳绿更深、更静。",
+    "clue_3_hint_en": "A moist bamboo-leaf green, deeper and quieter than willow green.",
+    "distractors": [
+      "cangse",
+      "liulv",
+      "shilv"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "shuangse",
+    "name_cn": "霜色",
+    "pinyin": "shuāng sè",
+    "name_en": "Frost",
+    "hex": "#E4E8EA",
+    "rgb": [
+      228,
+      232,
+      234
+    ],
+    "hsl": [
+      200,
+      12,
+      91
+    ],
+    "family": "white",
+    "poem_cn": "月落乌啼霜满天，江枫渔火对愁眠。",
+    "poet_cn": "张继",
+    "poet_en": "Zhang Ji",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "The moon sets, crows cry, and frost fills the sky; river maples and fishing lights face a sleepless night.",
+    "clue_2_pigment_cn": "秋霜覆地的冷白，微带青灰。",
+    "clue_2_pigment_en": "The cold white of autumn frost on the ground, faintly blue-grey.",
+    "clue_3_hint_cn": "冷白近灰，比月白更干、更清冽。",
+    "clue_3_hint_en": "A cold white near grey, drier and sharper than moon white.",
+    "distractors": [
+      "yuebai",
+      "suse",
+      "tubai"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "ouhe",
+    "name_cn": "藕荷",
+    "pinyin": "ǒu hé",
+    "name_en": "Lotus-Root Mauve",
+    "hex": "#A98EAA",
+    "rgb": [
+      169,
+      142,
+      170
+    ],
+    "hsl": [
+      298,
+      14,
+      61
+    ],
+    "family": "purple",
+    "poem_cn": "相携烧笋苦竹寺，却下踏藕荷花洲。",
+    "poet_cn": "苏轼",
+    "poet_en": "Su Shi",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Together we gather bamboo shoots at the bitter-bamboo temple, then step down onto the lotus-root flower isle.",
+    "clue_2_pigment_cn": "藕荷色取荷花与藕的淡紫粉，灰中带紫。",
+    "clue_2_pigment_en": "Named for lotus bloom and lotus root: a pale mauve, greyed and softly purple.",
+    "clue_3_hint_cn": "灰紫带粉，像藕断面与荷瓣交界的颜色。",
+    "clue_3_hint_en": "A grey-purple touched with pink, the colour where lotus root meets petal.",
+    "distractors": [
+      "jiangzi",
+      "zitang",
+      "ganzi"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "cangse",
+    "name_cn": "苍色",
+    "pinyin": "cāng sè",
+    "name_en": "Ash Green",
+    "hex": "#6E8278",
+    "rgb": [
+      110,
+      130,
+      120
+    ],
+    "hsl": [
+      150,
+      8,
+      47
+    ],
+    "family": "green",
+    "poem_cn": "苍苍竹林寺，杳杳钟声晚。",
+    "poet_cn": "刘长卿",
+    "poet_en": "Liu Changqing",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "Deep in green, the bamboo-grove temple; far off, the evening bell fades.",
+    "clue_2_pigment_cn": "苍为草木深远的青灰，苍色是带灰的青绿。",
+    "clue_2_pigment_en": "Cang names the grey-green of deep vegetation; cang-colour is green veiled with ash.",
+    "clue_3_hint_cn": "灰青绿，比竹青更灰、更苍老。",
+    "clue_3_hint_en": "A greyed green, greyer and older than bamboo green.",
+    "distractors": [
+      "zhuqing",
+      "shilv",
+      "liulv"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "xiangse",
+    "name_cn": "缃色",
+    "pinyin": "xiāng sè",
+    "name_en": "Pale Silk Yellow",
+    "hex": "#D8C48A",
+    "rgb": [
+      216,
+      196,
+      138
+    ],
+    "hsl": [
+      45,
+      50,
+      69
+    ],
+    "family": "yellow",
+    "poem_cn": "正艳杏烧林，缃桃绣野，芳景如屏。",
+    "poet_cn": "柳永",
+    "poet_en": "Liu Yong",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Bright apricot sets the grove alight; pale-yellow peach embroiders the fields, and the fragrant view stands like a screen.",
+    "clue_2_pigment_cn": "缃是浅黄色的绢，缃色即淡绢黄。",
+    "clue_2_pigment_en": "Xiang is pale-yellow silk; the colour is that light silk yellow.",
+    "clue_3_hint_cn": "浅黄如旧绢，比鹅黄更柔、更暖灰。",
+    "clue_3_hint_en": "A light yellow like old silk, more muted and warmer-grey than gosling yellow.",
+    "distractors": [
+      "songhua",
+      "ehuang",
+      "qiuxiang"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "ganqing",
+    "name_cn": "绀青",
+    "pinyin": "gàn qīng",
+    "name_en": "Dark Indigo",
+    "hex": "#243656",
+    "rgb": [
+      36,
+      54,
+      86
+    ],
+    "hsl": [
+      218,
+      41,
+      24
+    ],
+    "family": "blue",
+    "poem_cn": "非石非玉色绀青，昆吾宝铁雕春冰。",
+    "poet_cn": "张耒",
+    "poet_en": "Zhang Lei",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Neither stone nor jade, its colour is dark indigo; Kunwu's precious iron carves the spring ice.",
+    "clue_2_pigment_cn": "绀为深青带赤的帛色，绀青近夜空深处的蓝。",
+    "clue_2_pigment_en": "Gan is a deep blue cloth, slightly red in the dark; gan-blue sits near the blue of deep night sky.",
+    "clue_3_hint_cn": "极深的青蓝，比靛青更深、近墨。",
+    "clue_3_hint_en": "A very deep blue, darker than indigo and close to ink.",
+    "distractors": [
+      "yaqing",
+      "dailan",
+      "canglan"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "piaose",
+    "name_cn": "缥色",
+    "pinyin": "piǎo sè",
+    "name_en": "Pale Blue Silk",
+    "hex": "#B7D4D8",
+    "rgb": [
+      183,
+      212,
+      216
+    ],
+    "hsl": [
+      187,
+      30,
+      78
+    ],
+    "family": "celadon",
+    "poem_cn": "绿波水暖鱼腮骤，缥色陂长麦首齐。",
+    "poet_cn": "宋祁",
+    "poet_en": "Song Qi",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Warm green waves quicken the fish; along the pale-blue slope the wheat stands level.",
+    "clue_2_pigment_cn": "缥是青白色的丝织品，缥色为淡青白。",
+    "clue_2_pigment_en": "Piao is a bluish-white silk; piao-colour is that pale blue-white.",
+    "clue_3_hint_cn": "淡青白，比天青更浅、更纱。",
+    "clue_3_hint_en": "A pale blue-white, lighter and more gauzy than sky celadon.",
+    "distractors": [
+      "tianqing",
+      "biluo",
+      "yuebai"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "tanse",
+    "name_cn": "檀色",
+    "pinyin": "tán sè",
+    "name_en": "Sandalwood",
+    "hex": "#B47364",
+    "rgb": [
+      180,
+      115,
+      100
+    ],
+    "hsl": [
+      11,
+      35,
+      55
+    ],
+    "family": "earth",
+    "poem_cn": "相看紫檀色，风摇振金锡。",
+    "poet_cn": "史浩",
+    "poet_en": "Shi Hao",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "They look on one another in purple sandalwood; the wind shakes and rings the golden staff.",
+    "clue_2_pigment_cn": "檀木心材的浅褐红，温润如沉香木色。",
+    "clue_2_pigment_en": "The light brown-red of sandalwood heartwood, warm as aged incense wood.",
+    "clue_3_hint_cn": "浅褐红，比赭石更浅、更粉润。",
+    "clue_3_hint_en": "A light brown-red, lighter and rosier than ochre.",
+    "distractors": [
+      "zheshi",
+      "hupo",
+      "lise"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "mose",
+    "name_cn": "墨色",
+    "pinyin": "mò sè",
+    "name_en": "Ink",
+    "hex": "#23272C",
+    "rgb": [
+      35,
+      39,
+      44
+    ],
+    "hsl": [
+      213,
+      11,
+      15
+    ],
+    "family": "ink",
+    "poem_cn": "西省归来名盖代，两行墨色尚如新。",
+    "poet_cn": "陆游",
+    "poet_en": "Lu You",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Returning from the western office, his name outshone the age; two lines of ink are still as fresh as new.",
+    "clue_2_pigment_cn": "松烟或油烟制成的墨，研磨后的浓黑。",
+    "clue_2_pigment_en": "Ink made from pine soot or lampblack, the dense black of the freshly ground stick.",
+    "clue_3_hint_cn": "近黑的墨，比烟墨更深、更纯。",
+    "clue_3_hint_en": "Near-black ink, deeper and purer than smoke ink.",
+    "distractors": [
+      "yanmo",
+      "yaqing",
+      "ganqing"
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "ailv",
+    "name_cn": "艾绿",
+    "pinyin": "ài lǜ",
+    "name_en": "Mugwort Green",
+    "hex": "#B7C4A8",
+    "rgb": [
+      183,
+      196,
+      168
+    ],
+    "hsl": [
+      88,
+      19,
+      71
+    ],
+    "family": "green",
+    "poem_cn": "艾绿浓香，鹅黄新酿。",
+    "poet_cn": "毛滂",
+    "poet_en": "Mao Pang",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Mugwort green, a thick fragrance; gosling yellow, a newly brewed wine.",
+    "clue_2_pigment_cn": "艾叶背面的灰绿，带粉白绒毛的感觉。",
+    "clue_2_pigment_en": "The grey-green of the underside of mugwort leaves, as if dusted with pale down.",
+    "clue_3_hint_cn": "灰绿偏浅，比苍色更浅、更粉。",
+    "clue_3_hint_en": "A light grey-green, paler and more powdery than ash green.",
+    "distractors": [
+      "liulv",
+      "zhuqing",
+      "cangse"
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "hupo",
+    "name_cn": "琥珀",
+    "pinyin": "hǔ pò",
+    "name_en": "Amber",
+    "hex": "#C98A32",
+    "rgb": [
+      201,
+      138,
+      50
+    ],
+    "hsl": [
+      35,
+      60,
+      49
+    ],
+    "family": "earth",
+    "poem_cn": "兰陵美酒郁金香，玉碗盛来琥珀光。",
+    "poet_cn": "李白",
+    "poet_en": "Li Bai",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "Lanling wine is fragrant with turmeric; poured into a jade bowl, it shines like amber.",
+    "clue_2_pigment_cn": "树脂化石的透明暖黄褐，酒色亦以此为喻。",
+    "clue_2_pigment_en": "The transparent warm yellow-brown of fossil resin, a colour long lent to wine.",
+    "clue_3_hint_cn": "透明感的暖琥珀黄褐，比杏黄更深、更金。",
+    "clue_3_hint_en": "A warm amber yellow-brown with a glassy feel, deeper and more golden than apricot yellow.",
+    "distractors": [
+      "tanse",
+      "zheshi",
+      "lise"
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "yaqing",
+    "name_cn": "鸦青",
+    "pinyin": "yā qīng",
+    "name_en": "Crow Blue",
+    "hex": "#343C48",
+    "rgb": [
+      52,
+      60,
+      72
+    ],
+    "hsl": [
+      216,
+      16,
+      24
+    ],
+    "family": "blue",
+    "poem_cn": "才近中秋月已清，鸦青幕挂一团冰。",
+    "poet_cn": "杨万里",
+    "poet_en": "Yang Wanli",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Just before mid-autumn the moon is already clear, a lump of ice hung on a crow-blue curtain.",
+    "clue_2_pigment_cn": "鸦羽的青黑色，蓝黑而有微光。",
+    "clue_2_pigment_en": "The blue-black of a crow's feather, dark with a faint sheen.",
+    "clue_3_hint_cn": "蓝黑近夜幕，比黛蓝更深、更冷。",
+    "clue_3_hint_en": "A blue-black near the night curtain, deeper and colder than eyebrow indigo.",
+    "distractors": [
+      "ganqing",
+      "dailan",
+      "canglan"
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "biluo",
+    "name_cn": "碧落",
+    "pinyin": "bì luò",
+    "name_en": "Azure Firmament",
+    "hex": "#A6CBE8",
+    "rgb": [
+      166,
+      203,
+      232
+    ],
+    "hsl": [
+      206,
+      59,
+      78
+    ],
+    "family": "blue",
+    "poem_cn": "上穷碧落下黄泉，两处茫茫皆不见。",
+    "poet_cn": "白居易",
+    "poet_en": "Bai Juyi",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "He searched the azure heavens above and the yellow springs below; in both vast places she was nowhere found.",
+    "clue_2_pigment_cn": "碧落指青天，色为明净的天蓝。",
+    "clue_2_pigment_en": "Biluo means the blue sky; the colour is a clear, open azure.",
+    "clue_3_hint_cn": "明净天蓝，比月白更深、比群青更浅。",
+    "clue_3_hint_en": "A clear sky blue, deeper than moon white and lighter than ultramarine.",
+    "distractors": [
+      "qunqing",
+      "canglan",
+      "dianqing"
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "xinghuang",
+    "name_cn": "杏黄",
+    "pinyin": "xìng huáng",
+    "name_en": "Apricot Yellow",
+    "hex": "#E8A03A",
+    "rgb": [
+      232,
+      160,
+      58
+    ],
+    "hsl": [
+      35,
+      79,
+      57
+    ],
+    "family": "yellow",
+    "poem_cn": "揉蓝衫子杏黄裙，独倚玉阑无语、点檀唇。",
+    "poet_cn": "秦观",
+    "poet_en": "Qin Guan",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "A rubbed-blue blouse, an apricot-yellow skirt; alone by the jade rail, silent, she touches sandalwood to her lips.",
+    "clue_2_pigment_cn": "熟杏果皮的橙黄，明快而温。",
+    "clue_2_pigment_en": "The orange-yellow of a ripe apricot skin, bright and warm.",
+    "clue_3_hint_cn": "明橙黄，比琥珀更亮、比鹅黄更橙。",
+    "clue_3_hint_en": "A bright orange-yellow, brighter than amber and more orange than gosling yellow.",
+    "distractors": [
+      "qiuxiang",
+      "ehuang",
+      "songhua"
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "qunqing",
+    "name_cn": "群青",
+    "pinyin": "qún qīng",
+    "name_en": "Ultramarine",
+    "hex": "#345EAA",
+    "rgb": [
+      52,
+      94,
+      170
+    ],
+    "hsl": [
+      219,
+      53,
+      44
+    ],
+    "family": "blue",
+    "poem_cn": "潮花人鬓白，山色佛头青。",
+    "poet_cn": "白玉蟾",
+    "poet_en": "Bai Yuchan",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Tide flowers pale as hair at the temples; the hills wear the blue of a Buddha's crown.",
+    "clue_2_pigment_cn": "青金石研磨的群青，浓郁的矿蓝。",
+    "clue_2_pigment_en": "Ultramarine ground from lapis lazuli, a rich mineral blue.",
+    "clue_3_hint_cn": "浓郁矿蓝，比靛青更艳、比碧落更深。",
+    "clue_3_hint_en": "A rich mineral blue, brighter than indigo and deeper than azure firmament.",
+    "distractors": [
+      "dianqing",
+      "canglan",
+      "dailan"
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "feise",
+    "name_cn": "妃色",
+    "pinyin": "fēi sè",
+    "name_en": "Consort Pink",
+    "hex": "#E8BFC3",
+    "rgb": [
+      232,
+      191,
+      195
+    ],
+    "hsl": [
+      354,
+      47,
+      83
+    ],
+    "family": "red",
+    "poem_cn": "粉红轻浅靓妆新，和露和烟别近邻。",
+    "poet_cn": "吴融",
+    "poet_en": "Wu Rong",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "A light, shallow pink, freshly dressed; wet with dew and smoke, it leaves the neighbour's branch.",
+    "clue_2_pigment_cn": "妃色是淡粉红，如薄施脂粉的颊色。",
+    "clue_2_pigment_en": "Consort pink is a pale pink, like cheeks lightly touched with rouge.",
+    "clue_3_hint_cn": "淡粉红，比银红更浅、更柔。",
+    "clue_3_hint_en": "A pale pink, lighter and softer than silver red.",
+    "distractors": [
+      "yinhong",
+      "yanzhi",
+      "ailv"
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "canglan",
+    "name_cn": "苍蓝",
+    "pinyin": "cāng lán",
+    "name_en": "Slate Blue",
+    "hex": "#3F6274",
+    "rgb": [
+      63,
+      98,
+      116
+    ],
+    "hsl": [
+      200,
+      30,
+      35
+    ],
+    "family": "blue",
+    "poem_cn": "青苍山色挼蓝翠，潋滟湖光照眼新。",
+    "poet_cn": "释慧远",
+    "poet_en": "Shi Huiyuan",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Blue-grey hills rubbed with indigo green; the lake light, bright and rippling, is new to the eye.",
+    "clue_2_pigment_cn": "苍蓝是带灰的蓝色，如远水与暮山之间。",
+    "clue_2_pigment_en": "Cang-blue is blue mixed with grey, the tone between distant water and dusk hills.",
+    "clue_3_hint_cn": "灰蓝偏青，比黛蓝更青、更湿。",
+    "clue_3_hint_en": "A grey-blue leaning teal, greener and wetter than eyebrow indigo.",
+    "distractors": [
+      "dailan",
+      "dianqing",
+      "qunqing"
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "qiuxiang",
+    "name_cn": "秋香",
+    "pinyin": "qiū xiāng",
+    "name_en": "Autumn Fragrance",
+    "hex": "#C2A04C",
+    "rgb": [
+      194,
+      160,
+      76
+    ],
+    "hsl": [
+      43,
+      49,
+      53
+    ],
+    "family": "yellow",
+    "poem_cn": "薇帐半年春艳，桂丛四季秋香。",
+    "poet_cn": "范成大",
+    "poet_en": "Fan Chengda",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "The rose-curtain keeps half a year of spring splendour; the cassia grove keeps autumn fragrance through all seasons.",
+    "clue_2_pigment_cn": "秋香色如桂花与秋叶的黄绿褐，沉而暖。",
+    "clue_2_pigment_en": "Autumn-fragrance colour is the yellow-green brown of cassia and autumn leaves, muted and warm.",
+    "clue_3_hint_cn": "黄绿带褐，比缃色更深、更橄榄。",
+    "clue_3_hint_en": "Yellow-green with brown, deeper and more olive than pale silk yellow.",
+    "distractors": [
+      "xinghuang",
+      "songhua",
+      "ehuang"
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "jiangzi",
+    "name_cn": "绛紫",
+    "pinyin": "jiàng zǐ",
+    "name_en": "Crimson Purple",
+    "hex": "#7C3F5A",
+    "rgb": [
+      124,
+      63,
+      90
+    ],
+    "hsl": [
+      333,
+      33,
+      37
+    ],
+    "family": "purple",
+    "poem_cn": "及来江南花亦好，绛紫浅红如舞娥。",
+    "poet_cn": "梅尧臣",
+    "poet_en": "Mei Yaochen",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Coming south of the river, the flowers are fine too: crimson-purple and pale red, like dancing maidens.",
+    "clue_2_pigment_cn": "绛为深红，绛紫是红中带紫的深色。",
+    "clue_2_pigment_en": "Jiang is deep red; crimson-purple is a deep colour where red turns toward purple.",
+    "clue_3_hint_cn": "深红紫，比胭脂更紫、比绀紫更红。",
+    "clue_3_hint_en": "A deep red-purple, more purple than rouge and redder than dark purple.",
+    "distractors": [
+      "zitang",
+      "ganzi",
+      "ouhe"
+    ]
+  },
+  {
+    "id": 26,
+    "slug": "suse",
+    "name_cn": "素色",
+    "pinyin": "sù sè",
+    "name_en": "Plain Silk",
+    "hex": "#F3EEE4",
+    "rgb": [
+      243,
+      238,
+      228
+    ],
+    "hsl": [
+      40,
+      38,
+      92
+    ],
+    "family": "white",
+    "poem_cn": "高低连素色，上下接清规。",
+    "poet_cn": "李商隐",
+    "poet_en": "Li Shangyin",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "High and low, the plain colour joins; above and below, the clear circle meets.",
+    "clue_2_pigment_cn": "素为未经染色的生绢，素色即本白。",
+    "clue_2_pigment_en": "Su is undyed raw silk; plain colour is that natural, uncoloured white.",
+    "clue_3_hint_cn": "暖本白，比荼白更暖、比霜色更黄。",
+    "clue_3_hint_en": "A warm natural white, warmer than tea-flower white and yellower than frost.",
+    "distractors": [
+      "tubai",
+      "shuangse",
+      "yuebai"
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "tubai",
+    "name_cn": "荼白",
+    "pinyin": "tú bái",
+    "name_en": "Tea-Flower White",
+    "hex": "#F7F6F0",
+    "rgb": [
+      247,
+      246,
+      240
+    ],
+    "hsl": [
+      51,
+      30,
+      95
+    ],
+    "family": "white",
+    "poem_cn": "点火樱桃，照一架、荼蘼如雪。",
+    "poet_cn": "辛弃疾",
+    "poet_en": "Xin Qiji",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Cherries glow like little flames, lighting a trellis of tea-flowers white as snow.",
+    "clue_2_pigment_cn": "荼蘼花的白色，洁净而微暖。",
+    "clue_2_pigment_en": "The white of the tea-flower vine, clean and faintly warm.",
+    "clue_3_hint_cn": "洁白微暖，比素色更白、更净。",
+    "clue_3_hint_en": "A clean, faintly warm white, whiter and clearer than plain silk.",
+    "distractors": [
+      "suse",
+      "shuangse",
+      "yuebai"
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "lise",
+    "name_cn": "黎色",
+    "pinyin": "lí sè",
+    "name_en": "Dark Umber",
+    "hex": "#4A4038",
+    "rgb": [
+      74,
+      64,
+      56
+    ],
+    "hsl": [
+      27,
+      14,
+      25
+    ],
+    "family": "earth",
+    "poem_cn": "朱颜荏苒变黎黑，走遍天涯常是客。",
+    "poet_cn": "宋汝为",
+    "poet_en": "Song Ruwei",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "The rosy face slowly turns dark umber; walking to the ends of the earth, one is always a guest.",
+    "clue_2_pigment_cn": "黎为黑中带黄的深色，如久经风霜的土色。",
+    "clue_2_pigment_en": "Li is a dark colour, black with yellow-brown, like earth long weathered by wind and frost.",
+    "clue_3_hint_cn": "深褐近黑，比赭石更深、更灰。",
+    "clue_3_hint_en": "A deep brown near black, darker and greyer than ochre.",
+    "distractors": [
+      "zheshi",
+      "tanse",
+      "hupo"
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "dianqing",
+    "name_cn": "靛青",
+    "pinyin": "diàn qīng",
+    "name_en": "Indigo",
+    "hex": "#1F5C8A",
+    "rgb": [
+      31,
+      92,
+      138
+    ],
+    "hsl": [
+      206,
+      63,
+      33
+    ],
+    "family": "blue",
+    "poem_cn": "水脚浮青靛，湖唇滉白沙。",
+    "poet_cn": "王之道",
+    "poet_en": "Wang Zhidao",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "At the water's foot, blue indigo floats; along the lake's lip, white sand washes.",
+    "clue_2_pigment_cn": "蓼蓝等植物染出的靛蓝，深而沉静。",
+    "clue_2_pigment_en": "The indigo dyed from plants such as knotweed, deep and quiet.",
+    "clue_3_hint_cn": "沉静靛蓝，比群青更深、比绀青更亮。",
+    "clue_3_hint_en": "A quiet indigo, deeper than ultramarine and brighter than dark indigo.",
+    "distractors": [
+      "qunqing",
+      "canglan",
+      "dailan"
+    ]
+  },
+  {
+    "id": 30,
+    "slug": "ganzi",
+    "name_cn": "绀紫",
+    "pinyin": "gàn zǐ",
+    "name_en": "Dark Purple",
+    "hex": "#4A335C",
+    "rgb": [
+      74,
+      51,
+      92
+    ],
+    "hsl": [
+      274,
+      29,
+      28
+    ],
+    "family": "purple",
+    "poem_cn": "一泓绀紫澄碧，中有睡蛟龙。",
+    "poet_cn": "王质",
+    "poet_en": "Wang Zhi",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "A pool of dark purple, clear and blue-green, and in it a sleeping dragon.",
+    "clue_2_pigment_cn": "绀紫是深青紫，如暮色中的紫帛。",
+    "clue_2_pigment_en": "Gan-purple is a deep blue-purple, like purple silk in twilight.",
+    "clue_3_hint_cn": "深青紫，比绛紫更蓝、更暗。",
+    "clue_3_hint_en": "A deep blue-purple, bluer and darker than crimson purple.",
+    "distractors": [
+      "zitang",
+      "jiangzi",
+      "ouhe"
+    ]
+  },
+  {
+    "id": 31,
+    "slug": "yinhong",
+    "name_cn": "银红",
+    "pinyin": "yín hóng",
+    "name_en": "Silver Red",
+    "hex": "#E4C6D0",
+    "rgb": [
+      228,
+      198,
+      208
+    ],
+    "hsl": [
+      340,
+      36,
+      84
+    ],
+    "family": "red",
+    "poem_cn": "银红裙裥皱宫纱，风前坐，闲斗郁金芽。",
+    "poet_cn": "蒋捷",
+    "poet_en": "Jiang Jie",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "Silver-red skirt pleats crease the palace gauze; seated before the wind, she idly matches turmeric buds.",
+    "clue_2_pigment_cn": "银红是粉红中带银光的浅红色。",
+    "clue_2_pigment_en": "Silver red is a light red-pink with a silvery sheen.",
+    "clue_3_hint_cn": "浅粉红带银，比妃色略深、比胭脂浅得多。",
+    "clue_3_hint_en": "A light pink with silver, a little deeper than consort pink and much lighter than rouge.",
+    "distractors": [
+      "feise",
+      "yanzhi",
+      "shuangse"
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "liulv",
+    "name_cn": "柳绿",
+    "pinyin": "liǔ lǜ",
+    "name_en": "Willow Green",
+    "hex": "#9BC47A",
+    "rgb": [
+      155,
+      196,
+      122
+    ],
+    "hsl": [
+      93,
+      39,
+      62
+    ],
+    "family": "green",
+    "poem_cn": "东风艳阳色，柳绿花如霰。",
+    "poet_cn": "杨巨源",
+    "poet_en": "Yang Juyuan",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "The east wind carries the colour of bright sun; willows are green, and blossoms fall like sleet.",
+    "clue_2_pigment_cn": "初春柳叶的嫩绿，清新偏黄。",
+    "clue_2_pigment_en": "The tender green of early-spring willow leaves, fresh and slightly yellow.",
+    "clue_3_hint_cn": "嫩黄绿，比竹青更浅、更亮。",
+    "clue_3_hint_en": "A tender yellow-green, lighter and brighter than bamboo green.",
+    "distractors": [
+      "ailv",
+      "zhuqing",
+      "cangse"
+    ]
+  },
+  {
+    "id": 33,
+    "slug": "ehuang",
+    "name_cn": "鹅黄",
+    "pinyin": "é huáng",
+    "name_en": "Gosling Yellow",
+    "hex": "#F0D36A",
+    "rgb": [
+      240,
+      211,
+      106
+    ],
+    "hsl": [
+      47,
+      82,
+      68
+    ],
+    "family": "yellow",
+    "poem_cn": "看尽鹅黄嫩绿，都是江南旧相识。",
+    "poet_cn": "姜夔",
+    "poet_en": "Jiang Kui",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "I have seen all the gosling yellow and tender green; they are old acquaintances from south of the river.",
+    "clue_2_pigment_cn": "幼鹅绒毛的嫩黄，浅而明亮。",
+    "clue_2_pigment_en": "The tender yellow of a gosling's down, light and bright.",
+    "clue_3_hint_cn": "嫩黄，比杏黄更浅、比缃色更亮。",
+    "clue_3_hint_en": "A tender yellow, lighter than apricot yellow and brighter than pale silk yellow.",
+    "distractors": [
+      "songhua",
+      "xiangse",
+      "xinghuang"
+    ]
+  },
+  {
+    "id": 34,
+    "slug": "zitang",
+    "name_cn": "紫棠",
+    "pinyin": "zǐ táng",
+    "name_en": "Purple Rosewood",
+    "hex": "#5E3A46",
+    "rgb": [
+      94,
+      58,
+      70
+    ],
+    "hsl": [
+      340,
+      24,
+      30
+    ],
+    "family": "purple",
+    "poem_cn": "插犀头角何峥嵘，紫棠色照长弓骍。",
+    "poet_cn": "刘弇",
+    "poet_en": "Liu Yan",
+    "dynasty_en": "Song",
+    "clue_1_poem_en": "The rhinoceros horn rises steep and strange; purple rosewood shines on the long red bow.",
+    "clue_2_pigment_cn": "紫棠是紫中带褐的深色，如紫檀木。",
+    "clue_2_pigment_en": "Purple rosewood is a deep purple-brown, like the wood of red sandalwood.",
+    "clue_3_hint_cn": "深褐紫，比绛紫更褐、更暗。",
+    "clue_3_hint_en": "A deep brown-purple, browner and darker than crimson purple.",
+    "distractors": [
+      "ganzi",
+      "jiangzi",
+      "ouhe"
+    ]
+  },
+  {
+    "id": 35,
+    "slug": "songhua",
+    "name_cn": "松花",
+    "pinyin": "sōng huā",
+    "name_en": "Pine Pollen",
+    "hex": "#D6D27C",
+    "rgb": [
+      214,
+      210,
+      124
+    ],
+    "hsl": [
+      57,
+      52,
+      66
+    ],
+    "family": "yellow",
+    "poem_cn": "轻如松花落金粉，浓似苔锦含碧滋。",
+    "poet_cn": "李白",
+    "poet_en": "Li Bai",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "Light as pine pollen falling in gold dust; rich as moss brocade holding green moisture.",
+    "clue_2_pigment_cn": "松花粉的淡黄绿，轻而粉。",
+    "clue_2_pigment_en": "The pale yellow-green of pine pollen, light and powdery.",
+    "clue_3_hint_cn": "淡黄绿，比鹅黄更绿、比柳绿更黄。",
+    "clue_3_hint_en": "A pale yellow-green, greener than gosling yellow and yellower than willow green.",
+    "distractors": [
+      "xiangse",
+      "ehuang",
+      "qiuxiang"
+    ]
+  },
+  {
+    "id": 36,
+    "slug": "yanmo",
+    "name_cn": "烟墨",
+    "pinyin": "yān mò",
+    "name_en": "Smoke Ink",
+    "hex": "#584C52",
+    "rgb": [
+      88,
+      76,
+      82
+    ],
+    "hsl": [
+      330,
+      7,
+      32
+    ],
+    "family": "ink",
+    "poem_cn": "上党碧松烟，夷陵丹砂末。",
+    "poet_cn": "李白",
+    "poet_en": "Li Bai",
+    "dynasty_en": "Tang",
+    "clue_1_poem_en": "Blue pine-smoke from Shangdang, cinnabar powder from Yiling.",
+    "clue_2_pigment_cn": "松烟墨的灰黑，比纯墨色更灰、更紫褐。",
+    "clue_2_pigment_en": "The grey-black of pine-soot ink, greyer and more purple-brown than pure ink.",
+    "clue_3_hint_cn": "灰黑带紫褐，比墨色浅、比鸦青更暖。",
+    "clue_3_hint_en": "A grey-black with purple-brown, lighter than ink and warmer than crow blue.",
+    "distractors": [
+      "mose",
+      "zitang",
+      "ganzi"
+    ]
+  }
+]
