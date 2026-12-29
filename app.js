@@ -247,9 +247,11 @@ function gridMarks() {
   return marks.join(" ");
 }
 
+const SITE_URL = "https://isaneslctxuy.github.io/inkhue/";
+
 function shareText() {
   const outcome = state.won ? `${state.guesses.length}/${MAX_TRIES}` : `X/${MAX_TRIES}`;
-  return `拾色笺 · InkHue #${puzzleNo}\n${gridMarks()}\n${outcome}`;
+  return `拾色笺 · InkHue #${puzzleNo}\n${gridMarks()}\n${outcome}\n${SITE_URL}`;
 }
 
 function renderStatus() {
@@ -440,9 +442,14 @@ function drawCard() {
   ctx.fillStyle = "#6d675f";
   ctx.fillText(state.won ? `${state.guesses.length}/${MAX_TRIES}` : `X/${MAX_TRIES}`, 120, 1268);
 
-  ctx.fillStyle = "#8d96a3";
+  ctx.fillStyle = "#6b7583";
   ctx.font = "24px 'Noto Serif SC', serif";
   ctx.fillText("拾色笺 · InkHue", 120, 1340);
+  ctx.font = "22px 'Noto Serif', 'Noto Serif SC', serif";
+  ctx.fillStyle = "#8d96a3";
+  ctx.textAlign = "right";
+  ctx.fillText(SITE_URL.replace(/^https?:\/\//, "").replace(/\/$/, ""), w - 120, 1340);
+  ctx.textAlign = "left";
 }
 
 async function saveCard() {
